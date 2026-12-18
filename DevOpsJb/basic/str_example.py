@@ -1,6 +1,6 @@
 
 
-pattern = "The price is 28$ in UK" 
-splited = pattern.split(" ")
+pattern= "The price is 28$ in UK"
+splited = pattern.split("$")
 
-print("end of code")
+print ("end of code")

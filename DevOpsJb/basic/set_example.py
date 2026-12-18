@@ -10,5 +10,5 @@ list_2_as_set = set(list_2)
 
 diff_set_cast = list_1_as_set - list_2_as_set
 xor_set = set_1 ^ set_2
-diff_set = set_1 - set_2
-print(xor_set)
+diff_set = set_1-set_2
+print (xor_set)

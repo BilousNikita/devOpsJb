@@ -1,16 +1,15 @@
-# start and stop by {}
-# , must be between each key -value pair   
-# : must be between key to value
-person_1 = {
+# start ande stop by {}
+# , must be between each key-value pairs
+# : must be between key to value  
 
+person_1 = {
     "first_name":"Leo",
-    "last_name":"Messi",
     "is_artist":False,
-    "age":34 
+    "last_name":"Messi",
+    "age":34
 
 }
 person_2 = {
-
     "first_name":"John",
     "last_name":"Due",
     "is_artist":True,
@@ -19,12 +18,13 @@ person_2 = {
 }
 
 person_1_name = person_1["first_name"]
-person_1_updated = person_1.get("first_name","Leonid")
+person_1_updated = person_1.get("First_name","Leonid")
 person_1["first_name"] = "Leonal"
-person_1["counry"] = "Spain"
+person_1["Country"] = "Spain"
 
-if person_1.get("age",0) <  person_2.get("age",0):
 
-    print("person 1 is older")
+if person_1.get("age",0) < person_2.get("age",0):
 
-("code end")
+    print ("Person 1 is older")
+
+print ("code end")
