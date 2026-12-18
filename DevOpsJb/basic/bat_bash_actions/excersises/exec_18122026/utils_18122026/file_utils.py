@@ -13,5 +13,5 @@ class fileUtils():
 
         for line in lines:
             if text_to_find in line:
-                print (f"#### text found {text_to_find}###")
+                print (f"#### text found {text_to_find} ####")
                 break
