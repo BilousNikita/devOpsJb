@@ -1,0 +1,22 @@
+num_1 = 12
+num_2 = 5
+num_3 = 7
+
+
+sum = num_1 + num_2
+diff = num_1-num_2
+multipe = num_1 * num_2 
+dived_1 = num_1 / num_2
+dived_2 = num_1//num_2
+dived_3 = num_1//num_3
+dived_1 = dived_1 * dived_1
+num_4 = 2 ** 3
+temp = 5 
+
+print(f"the summary of {num_1} and {num_2} is {sum} it can be {num_1+num_2}")
+print(f"the value of div_1 is {dived_1}")
+print(f"the value of div_2 is {dived_2}")
+print(f"the value of div_3 is {dived_3}")
+print(f"the value of multipe is {multipe}")
+print(f"the value of num_4 is {num_4}")
+print(f"the value of temp is {temp}")
