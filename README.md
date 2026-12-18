@@ -12,7 +12,7 @@ Each folder is a topic from class or a homework assignment; the code is written 
 | [`DevOpsJb/basic/bat_bash_actions`](DevOpsJb/basic/bat_bash_actions) | Running Bash and batch scripts from Python (incl. Linux via WSL), handling missing arguments and errors |
 | [`DevOpsJb/basic/yaml_training`](DevOpsJb/basic/yaml_training) | Loading application config from YAML |
 | [`DevOpsJb/basic/oop_example`](DevOpsJb/basic/oop_example), [`data_and_product_oop`](DevOpsJb/basic/data_and_product_oop) | Object-oriented Python: classes and data models |
-| [`exersices`](exersices) | Weekly class exercises and homework, lessons 1–6 |
+| [`exercises`](exercises) | Weekly class exercises and homework, lessons 1–6 |
 | [`Home_studies/part_1`](Home_studies/part_1) | Self-study: input validation, email check, unit converter, timeouts |
 | [`ui_testing`](ui_testing) | First steps in UI testing |
 
