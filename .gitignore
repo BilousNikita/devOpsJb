@@ -22,3 +22,5 @@ venv/
 /target/
 /dest/
 /backup_by_move/
+
+/exercises/files_exec/files/
