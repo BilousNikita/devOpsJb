@@ -1,0 +1,18 @@
+
+student:
+  name: David
+  age: 22
+  is_active: true
+  has_paid: false
+
+  courses:
+    - Python
+    - Linux
+    - Networking
+
+
+
+grades:
+  - 85
+  - 77
+  - 66
