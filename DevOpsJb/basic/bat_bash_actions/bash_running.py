@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 import subprocess
 
-script_path = Path(__file__).resolve().parent / "create_and_rename.sh"
+script_path = Path(__file__).resolve().parent / "script_bash.sh"
 
 # add git bash bin file to enviroment variables 
 

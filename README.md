@@ -5,7 +5,6 @@ Each folder is a topic from class or a homework assignment.
 
 Most class examples in `DevOpsJb/basic` and `exercises/basic` come from the instructor's repository,
 [KobyD1/vsProjects](https://github.com/KobyD1/vsProjects), and are kept here as study material.
-Files ending in `_koby` are the instructor's version of a file that I also have in my own version.
 My own practice is in `Home_studies`.
 
 ## What's inside
@@ -14,9 +13,8 @@ My own practice is in `Home_studies`.
 |---|---|
 | [`DevOpsJb/basic`](DevOpsJb/basic) | Core Python: strings, lists, sets, dicts, slicing, loops, functions, flow control |
 | [`DevOpsJb/basic/devOpsFiles`](DevOpsJb/basic/devOpsFiles) | Working with the OS: files, environment variables, `os`, `pathlib`, `shutil` |
-| [`DevOpsJb/basic/bat_bash_actions`](DevOpsJb/basic/bat_bash_actions) | Running Bash and batch scripts from Python (incl. Linux via WSL), handling missing arguments and errors |
+| [`DevOpsJb/basic/bat_bash_actions`](DevOpsJb/basic/bat_bash_actions) | Running Bash and batch scripts from Python (incl. Linux via WSL), handling missing arguments and errors, checking results with `assert` |
 | [`DevOpsJb/basic/yaml_training`](DevOpsJb/basic/yaml_training) | Loading application config from YAML; `lesson_22122026`: lists, quoting, `%YAML 1.2` header and boolean values (`Yes`, `off`, `NO`) |
-| [`DevOpsJb/basic/bash_bat_example`](DevOpsJb/basic/bash_bat_example) | Running Linux commands, Bash and batch scripts from Python; checking results with `assert` |
 | [`DevOpsJb/basic/oop_example`](DevOpsJb/basic/oop_example), [`data_and_product_oop`](DevOpsJb/basic/data_and_product_oop) | Object-oriented Python: classes and data models |
 | [`exercises`](exercises) | Weekly class exercises and homework: `lesson_1` … `lesson_6`; `files_exec`: log and disk utilities |
 | [`Home_studies/part_1`](Home_studies/part_1) | Self-study: input validation, email check, unit converter, timeouts |
