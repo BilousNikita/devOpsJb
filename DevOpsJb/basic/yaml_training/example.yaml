@@ -1,0 +1,15 @@
+
+
+Student :
+  firstName : John
+  lastName : Due
+  Age : 34
+  City : TLV
+  Country : Israel
+
+Grades : 
+  - 78
+  - 67
+  - 98
+
+College : TAU
