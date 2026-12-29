@@ -12,7 +12,7 @@ s3 = s3_utils.create_s3_client()
 
 s3_utils.create_bucket_if_not_exist(s3,bucket)
 # Enable versioning
-# s3.put_bucket_versioning(Bucket=bucket,VersioningConfiguration={"Status": "Enabled"})
+s3.put_bucket_versioning(Bucket=bucket,VersioningConfiguration={"Status": "Enabled"})
 
 # Create original object
 # Create original object

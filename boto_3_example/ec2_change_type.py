@@ -34,7 +34,7 @@ response = ec2.run_instances(
 instance_id = response["Instances"][0]["InstanceId"]
 
 
-ec2_utils.get_instance_type (instance_id,ec2)
+ec2_utils.get_instance_type(ec2, instance_id)
 
 ec2.modify_instance_attribute(
     InstanceId=instance_id,
@@ -43,6 +43,6 @@ ec2.modify_instance_attribute(
     }
 )
 
-ec2_utils.get_instance_type (instance_id,ec2)
+ec2_utils.get_instance_type(ec2, instance_id)
 
 
