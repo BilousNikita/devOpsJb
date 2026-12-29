@@ -52,7 +52,7 @@ class ec2Utils():
             }
         ]
     )
-        return response 
+        return response
 
 
     def get_instance_type(self,ec2,instance_id):
@@ -68,6 +68,7 @@ class ec2Utils():
 
     def get_disk_data(self,ec2,volume_id):
         volume = ec2.describe_volumes(VolumeIds=[volume_id])["Volumes"][0]
-            
+
         print(" disk size:", volume["Size"], "GB")
-   
+        return volume["Size"]
+
